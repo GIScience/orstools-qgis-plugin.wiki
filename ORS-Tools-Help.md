@@ -2,6 +2,25 @@
 
 This plugin enables easy usage of [openrouteservice](https://openrouteservice.org) API's in QGIS. Most endpoints can be used interactively from the map canvas or in batch from Point layers. **Note**, layers have to be single geometry Point layers, **not** MutliPoint layers. CRS different from WGS84 will be handled automatically.
 
+## TOC
+
+<!-- TOC depthFrom:2 depthTo:3 withLinks:1 updateOnSave:0 orderedList:0 -->
+
+- [Installation](#installation)
+- [Setup](#setup)
+- [Usage](#usage)
+	- [GUI](#gui)
+		- [Routing GUI](#routing-gui)
+		- [Isochrones GUI](#isochrones-gui)
+		- [Matrix GUI](#matrix-gui)
+	- [Processing Provider](#processing-provider)
+		- [Routing Processing](#routing-processing)
+		- [Isochrone Processing](#isochrone-processing)
+		- [Matrix Processing](#matrix-processing)
+- [Logging](#logging)
+
+<!-- /TOC -->
+
 ## Installation
 
 The ORS plugin is available over the official [QGIS plugin repository](https://plugins.qgis.org/plugins/OSMtools/) and is best installed from the QGIS built-in Plugin Manager. However, if you want or need to install the latest development version:
