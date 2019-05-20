@@ -8,6 +8,6 @@
 
 - [OSM tags](https://github.com/GIScience/openrouteservice/wiki/Tag-Filtering) used in openrouteservice profiles
 
-- [ORS interactive documenation](https://openrouteservice.org/dev/#/api-docs)
+- [ORS interactive documentation](https://openrouteservice.org/dev/#/api-docs)
 
 - [ORS restrictions](https://openrouteservice.org/restrictions/)
