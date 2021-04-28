@@ -2,7 +2,7 @@
 
 - [Installation, Setup, Usage](https://github.com/nilsnolde/OSMtools/wiki/ORS-Tools-Help)
 
-- [Forum](https://ask.openrouteservice.org/c/sdks) for more general questions
+- [Forum](https://ask.openrouteservice.org/c/sdks/qgis) for more general questions
 
 - [Issue tracker](https://github.com/nilsnolde/OSMtools/issues) for bugs/enhancement suggestions
 
