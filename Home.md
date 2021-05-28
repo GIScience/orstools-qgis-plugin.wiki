@@ -1,10 +1,10 @@
 # ORS Tools QGIS Plugin
 
-- [Installation, Setup, Usage](https://github.com/nilsnolde/OSMtools/wiki/ORS-Tools-Help)
+- [Installation, Setup, Usage](https://github.com/GIScience/orstools-qgis-plugin/wiki/ORS-Tools-Help)
 
 - [Forum](https://ask.openrouteservice.org/c/sdks/qgis) for more general questions
 
-- [Issue tracker](https://github.com/nilsnolde/OSMtools/issues) for bugs/enhancement suggestions
+- [Issue tracker](https://github.com/GIScience/orstools-qgis-plugin/issues) for bugs/enhancement suggestions
 
 - [OSM tags](https://github.com/GIScience/openrouteservice/wiki/Tag-Filtering) used in openrouteservice profiles
 
