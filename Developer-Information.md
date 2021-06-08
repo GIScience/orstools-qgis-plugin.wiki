@@ -8,5 +8,6 @@ $ designer ORStoolsDialogUI.ui
 Saving the file and `git diff` ensures nothing gets changed that shouldn't get changed.
 The file then has to be ["compiled"](https://www.riverbankcomputing.com/static/Docs/PyQt5/designer.html) to python using
 ```
-$ pyuic5 ORStoolsDialogUI.ui > ORStoolsDialogUI.py
+$ pyuic5 --import-from=. ORStoolsDialogUI.ui -o ORStoolsDialogUI.py
 ```
+where the `--import-from`-option is used to correctly import resources_rc - otherwise QGIS 3.16 will complain.
