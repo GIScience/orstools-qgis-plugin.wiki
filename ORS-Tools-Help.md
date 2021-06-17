@@ -25,7 +25,7 @@ This plugin enables easy usage of [openrouteservice](https://openrouteservice.or
 
 The ORS plugin is available over the official [QGIS plugin repository](https://plugins.qgis.org/plugins/ORStools/) and is best installed from the QGIS built-in Plugin Manager. However, if you want or need to install the latest development version:
 
-1. Download the ZIP archive from the [`master`](https://github.com/GIScience/orstools-qgis-plugin/tree/master) branch
+1. Download the ZIP archive from the [`main`](https://github.com/GIScience/orstools-qgis-plugin/tree/main) branch
 2. Unzip and copy the folder `ORStools` into your system's QGIS plugin directory:
   - **Linux**: `~/.local/share/QGIS/QGIS3/profiles/default/python/plugins`
   - **Windows**: `C:\Users\USER\AppData\Roaming\QGIS\QGIS3\profiles\default\python\plugins`
