@@ -38,7 +38,7 @@ First, you'll have to [sign-up](https://openrouteservice.org/sign-up) and regist
 
 In the configuration window (`Web` > `ORS Tools` > `Configuration`) you have set up the API key, which will be saved locally in a configuration file and will automatically be used across all tools. Here you can also set the base URL in case you're using a self-hosted ORS version and the requests per minute you're allocated (usually set to 40).
 
-![ORS Tools config](https://github.com/GIScience/orstools-qgis-plugin/blob/master/docs/wiki/img/wiki_orstools_config.png)
+![ORS Tools config](https://github.com/GIScience/orstools-qgis-plugin/blob/main/docs/wiki/img/wiki_orstools_config.png)
 
 ## Usage
 
@@ -51,7 +51,7 @@ The plugin offers 2 entry points for usage:
 
 The standard GUI is launched either from the `Web` toolbar or the `Web` menu:
 
-![ORS Tools GUI](https://github.com/GIScience/orstools-qgis-plugin/blob/master/docs/wiki/img/wiki_orstools_01.png)
+![ORS Tools GUI](https://github.com/GIScience/orstools-qgis-plugin/blob/main/docs/wiki/img/wiki_orstools_01.png)
 
 You'll find a shortcut to the configuration settings and the wiki here. Also, it will show you your available requests for the current period of time (usually one day) as soon as you made the first request in the current QGIS session.
 
