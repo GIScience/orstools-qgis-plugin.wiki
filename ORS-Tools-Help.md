@@ -63,9 +63,9 @@ You can use all available profiles from openrouteservice, including **wheelchair
 
 ##### Input features
 
-As input, either map start and locations directly from the map canvas by clicking the `Map now!` buttons and choosing a location in the map canvas, or use Point layers to route from/to. Batch operations involving whole layers are better performed using the [Processing tool](#routing-processing). The `Unique ID` fields let you specify the ID's being used to identify the output features, enabling joining of output and input layers.
+As input, either map start and locations directly from the map canvas by clicking the `green plus button` buttons and choosing a location in the map canvas, or use Point layers to route from/to. Batch operations involving whole layers are better performed using the [Processing tool](#routing-processing). The `Unique ID` fields let you specify the ID's being used to identify the output features, enabling joining of output and input layers.
 
-If you're using a layer for start and end locations, you can choose the mode. `Row by row` will route from each row in the start layer to the corresponding row in the destination layer. `All rows by all rows` will route each feature of the start layer to each feature of the destination layer, basically performing a matrix calculation. Use this option with care. In case you don't need the output geometries, but you're only interested in a table of the distance and/or duration, consider using the [Matrix API](#matrix-processing).
+If you're using a layer for start and end locations, you can choose the mode. `Row by row` will route from each row in the start layer to the corresponding row in the destination layer. `All-by-All` will route each feature of the start layer to each feature of the destination layer, basically performing a matrix calculation. Use this option with care. In case you don't need the output geometries, but you're only interested in a table of the distance and/or duration, consider using the [Matrix API](#matrix-processing).
 
 ##### Output features
 
@@ -82,7 +82,7 @@ For each operation a `LineString` layer will be output, which contains the follo
 
 ##### Parameters
 
-Here you also specify the transportation mode. Additionally you can choose the dimension to use in the calculation, which will also determine the unit of the `Ranges` parameter. If `time` is chosen the ranges have to be in **comma-separated** minutes of integer type (i.e. whole numbers), in case of `distance` the unit is in meters.
+Here you also specify the travel mode. Additionally you can choose the dimension to use in the calculation, which will also determine the unit of the `Ranges` parameter. If `time` is chosen the ranges have to be in **comma-separated** minutes of integer type (i.e. whole numbers), in case of `distance` the unit is in meters.
 
 ##### Input features
 
@@ -121,7 +121,7 @@ The Matrix tool calculates a N x M route matrix and outputs a geometryless table
 
 ##### Paramters
 
-You can only choose the transportation mode here.
+You can only choose the travel mode here.
 
 ##### Input features
 
