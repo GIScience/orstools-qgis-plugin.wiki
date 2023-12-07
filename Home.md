@@ -6,7 +6,7 @@
 
 - [Issue tracker](https://github.com/GIScience/orstools-qgis-plugin/issues) for bugs/enhancement suggestions
 
-- [OSM tags](https://github.com/GIScience/openrouteservice/wiki/Tag-Filtering) used in openrouteservice profiles
+- [OSM tags](https://giscience.github.io/openrouteservice/documentation/Tag-Filtering.html) used in openrouteservice profiles
 
 - [ORS interactive documentation](https://openrouteservice.org/dev/#/api-docs)
 
